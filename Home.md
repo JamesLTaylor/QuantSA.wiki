@@ -18,4 +18,3 @@ QuantSA is a library of quantitative finance tools, it is also an Excel addin wh
 * Allow plugins where sophisticated users can expose more advanced features alongside standard features.
 
 
-
